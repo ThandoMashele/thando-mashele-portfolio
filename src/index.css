@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-fallback: #000000;
+    --text-heading: #ffffff;
+    --text-body: #e2e8f0;
+    --text-secondary: #a8b5c7;
+    --accent-primary: #64cefb;
+    --accent-secondary: #a5e4ff;
+    --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    background-color: #000000;
+    color: #e2e8f0;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #000000;
+    color: #e2e8f0;
+    font-family: var(--font-body);
+    font-weight: 500;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #64cefb;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-tech {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .font-tech {
+    font-size: 0.8125rem;
+  }
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.25rem, 8vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  color: #ffffff;
+  text-wrap: balance;
+}
+
+@media (min-width: 768px) {
+  .section-heading {
+    font-weight: 700;
+    font-size: clamp(3rem, 6vw, 6rem);
+  }
+}
+
+.body-copy {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #e2e8f0;
+  max-width: 65ch;
+}
+
+@media (min-width: 768px) {
+  .body-copy {
+    font-size: 1.125rem;
+  }
+}
+
+/* ShinyText continuous 3-second left-to-right shimmer */
+@keyframes shiny-sweep {
+  0% {
+    background-position: 150% center;
+  }
+  100% {
+    background-position: -50% center;
+  }
+}
+
+.shiny-text {
+  color: #64cefb;
+  background-image: linear-gradient(
+    100deg,
+    #64cefb 0%,
+    #64cefb 35%,
+    #ffffff 50%,
+    #64cefb 65%,
+    #64cefb 100%
+  );
+  background-size: 200% auto;
+  background-position: 150% center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shiny-sweep 3s linear infinite;
+  display: inline-block;
+  padding-bottom: 0.08em;
+  padding-right: 0.04em;
+}
+
+.shiny-text--paused {
+  animation: none;
+  background-image: none;
+  -webkit-text-fill-color: #64cefb;
+  color: #64cefb;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .shiny-text {
+    animation: none;
+    background-image: none;
+    -webkit-text-fill-color: #64cefb;
+    color: #64cefb;
+  }
+}
