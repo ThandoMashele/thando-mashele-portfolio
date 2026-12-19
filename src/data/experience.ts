@@ -88,10 +88,10 @@ export const homepageJourneyItems: JourneyPreviewItem[] = [
   },
   {
     id: 'journey-uj',
-    date: 'Graduate & Honours Admission',
+    date: 'Graduation & Postgraduate Admission',
     organisation: 'University of Johannesburg',
     role: 'BCom Information Systems',
     description:
-      'BCom Information Systems graduate with admission into Honours in Information Systems.',
+      'Graduated Cum Laude and gained admission to BComHons Information Systems.',
   },
 ];

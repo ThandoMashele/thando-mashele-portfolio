@@ -46,7 +46,7 @@ export function AboutPage() {
     <>
       <PageMeta
         title="About | Thandolwami Mashele"
-        description="Learn about Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg focused on cloud computing, cybersecurity and AI."
+        description="Learn about Thandolwami Mashele, a BCom Information Systems (Cum Laude) graduate from the University of Johannesburg focused on cloud computing, cybersecurity and AI."
       />
 
       <section className="bg-transparent pt-32 pb-20 md:pt-40 md:pb-28">
@@ -81,10 +81,7 @@ export function AboutPage() {
                 </h2>
                 <div className="mt-4 space-y-4">
                   <p className="body-copy">
-                    I&apos;m Thandolwami Mashele, a BCom Information Systems graduate
-                    from the University of Johannesburg based in South Africa,
-                    focused on cloud computing, artificial intelligence and
-                    cybersecurity.
+                    I&apos;m Thandolwami Mashele. I graduated Cum Laude with a BCom Information Systems from the University of Johannesburg and have been admitted to BComHons Information Systems. My interests include cloud computing, artificial intelligence and cybersecurity.
                   </p>
                   <p className="body-copy">
                     My academic and practical path bridges business

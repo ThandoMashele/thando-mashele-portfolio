@@ -14,7 +14,7 @@ export function ExperiencePage() {
     <>
       <PageMeta
         title="Experience | Thandolwami Mashele"
-        description="Explore the professional experience of Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg."
+        description="Explore the professional experience of Thandolwami Mashele, a BCom Information Systems (Cum Laude) graduate from the University of Johannesburg."
       />
 
       <section className="bg-transparent pt-32 pb-24 md:pt-40 md:pb-32">

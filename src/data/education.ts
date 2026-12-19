@@ -18,15 +18,15 @@ export const educationEntries: EducationEntry[] = [
   {
     id: 'uj-honours',
     institution: 'University of Johannesburg',
-    qualification: 'Honours in Information Systems',
+    qualification: 'BComHons Information Systems',
     status: 'Admitted / Upcoming',
     description:
-      'Admitted to postgraduate Honours studies in Information Systems, deepening research and architectural focus across secure digital systems.',
+      'Admitted to the programme at the University of Johannesburg.',
   },
   {
     id: 'uj-undergraduate',
     institution: 'University of Johannesburg',
-    qualification: 'BCom Information Systems',
+    qualification: 'BCom Information Systems (Cum Laude)',
     status: 'Completed',
     description:
       'Completed undergraduate studies combining business foundations, systems analysis, database design, software development and information systems architecture.',

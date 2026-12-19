@@ -39,7 +39,7 @@ export const profile: ProfileConfig = {
   availability: 'Open to opportunities.',
   tagline: 'Building secure, intelligent digital systems.',
   heroTopLeft:
-    'BCom Information Systems graduate passionate about cloud, AI and cybersecurity.',
+    'BCom Information Systems (Cum Laude) · University of Johannesburg',
   heroTopRightLine1: 'Based in South Africa.',
   heroTopRightLine2: 'Open to opportunities.',
   heroEyebrow: 'CLOUD · AI · CYBERSECURITY',
@@ -59,7 +59,7 @@ export const profile: ProfileConfig = {
     siteUrl: null,
     defaultTitle: 'Thandolwami Mashele | Cloud, AI & Cybersecurity',
     defaultDescription:
-      'Explore the portfolio of Thandolwami Mashele, a BCom Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture.',
+      'Explore the portfolio of Thandolwami Mashele, a BCom Information Systems (Cum Laude) graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture.',
   },
 };
 
@@ -67,7 +67,7 @@ export const homepageAboutCopy = {
   label: '01 / ABOUT ME',
   heading: 'Where business meets technology.',
   paragraphs: [
-    "I'm Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg with a particular interest in cloud computing, artificial intelligence and cybersecurity.",
+    "I'm Thandolwami Mashele, a BCom Information Systems (Cum Laude) graduate from the University of Johannesburg with a particular interest in cloud computing, artificial intelligence and cybersecurity.",
     'I enjoy understanding how organisations work and translating real-world challenges into practical digital solutions.',
     "My experience spans systems architecture, cloud projects, cybersecurity and collaborative software development. I'm particularly interested in how emerging technologies can be built, deployed and secured responsibly.",
   ],

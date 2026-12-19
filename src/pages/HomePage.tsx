@@ -12,7 +12,7 @@ export function HomePage() {
     <>
       <PageMeta
         title="Thandolwami Mashele | Cloud, AI & Cybersecurity"
-        description="Explore the portfolio of Thandolwami Mashele, a BCom Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture."
+        description="Explore the portfolio of Thandolwami Mashele, a BCom Information Systems (Cum Laude) graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture."
       />
       <HeroSection />
       <IntroSection />
