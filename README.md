@@ -1,57 +1,39 @@
-# Thandolwami Mashele - Professional Portfolio
+# Thando Mashele · Portfolio
 
-![AWS Static Website](https://img.shields.io/badge/AWS-S3%2C%20CloudFront-orange)
-![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+**[Visit my portfolio](https://thando-mashele-portfolio.onrender.com/)** · [Explore EcoTrack Mpumalanga](https://thando-mashele-portfolio.onrender.com/projects/ecotrack-mpumalanga) · [Connect on LinkedIn](https://www.linkedin.com/in/thandolwami-mashele/)
 
-A professional portfolio website showcasing my skills in cloud computing, web development, and AWS services.
+I’m an Information Systems graduate from the University of Johannesburg interested in cloud infrastructure, cybersecurity and AI. This portfolio brings together my project work, experience and technical experiments.
 
-## 🚀 Live Demo
-- **Primary URL:** https://d2bfr7z8hjzjjb.cloudfront.net
-- **GitHub Pages:** https://thandomashele.github.io
+## Featured case study
 
-## 📋 Project Overview
-This project demonstrates:
-- Static website hosting on AWS S3
-- Content Delivery Network (CDN) with CloudFront
-- HTTPS security with SSL certificates
-- Responsive web design
-- Professional portfolio presentation
+**EcoTrack Mpumalanga** is a prototype for tracking climate projects and monitoring emissions across the province. As System Architect on a nine-person team, I helped translate stakeholder requirements into a system design and wrote the user manual.
 
-## 🛠️ Technologies Used
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Cloud:** AWS S3, CloudFront, Route 53
-- **Tools:** Git, GitHub, VS Code
-- **Deployment:** GitHub Actions, AWS CLI
+[![EcoTrack demo site showing four emissions gauges and threshold alerts](public/projects/ecotrack/dashboard.webp)](https://thando-mashele-portfolio.onrender.com/projects/ecotrack-mpumalanga)
 
-## 📁 Project Structure
-portfolio/
-├── index.html # Main portfolio page
-├── style.css # Styling and responsive design
-├── script.js # Interactive functionality
-├── Thandolwami_Mashele_CV.pdf # Professional resume
-└── README.md # Project documentation
+The [case study](https://thando-mashele-portfolio.onrender.com/projects/ecotrack-mpumalanga) follows project milestones, sensor trends and portfolio reporting. The screenshots show demonstration data. We also tested real-time sensor ingestion separately.
 
+## How the portfolio works
 
-## 🎯 Features
-- Responsive design for all devices
-- Professional contact forms
-- Downloadable CV
-- Skills showcase with icons
-- Education timeline
-- Multi-language support
+The site uses React, TypeScript, Vite, Tailwind CSS and Framer Motion. A shared layout keeps the background video playing across routes. Visitors can pause it, and the site respects reduced-motion preferences.
 
-## 🔧 Setup & Deployment
-1. Clone the repository
-2. Open `index.html` in a browser for local development
-3. For deployment: Files are automatically deployed to AWS S3 via GitHub Actions
+## Run locally
 
-## 📞 Contact
-- **Email:** cmashele85@gmail.com
-- **Phone:** 066 212 5099
-- **LinkedIn:** [Thandolwami Mashele](https://linkedin.com/in/thandolwami-mashele)
+```sh
+git clone https://github.com/ThandoMashele/thando-mashele-portfolio.git
+cd thando-mashele-portfolio
+npm ci
+npm run dev
+```
 
-## 📄 License
-This project is open source and available under the [MIT License](LICENSE).   
+Open the local URL printed by Vite. Run `npm run lint` for TypeScript checks and `npm run build` to generate the static site in `dist/`. Render deploys the site from `main`.
+
+## Development journal
+
+- [18 December 2026 · Investigating the video loop](docs/devlog/2026-12-18.md)
+- [19 December 2026 · Selecting EcoTrack screenshots](docs/devlog/2026-12-19.md)
+
+[Email me](mailto:cmashele85@gmail.com) · [LinkedIn](https://www.linkedin.com/in/thandolwami-mashele/)
+
+## Licence
+
+[MIT License](LICENSE)
