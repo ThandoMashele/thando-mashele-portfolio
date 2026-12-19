@@ -13,8 +13,8 @@ export function ExperiencePage() {
   return (
     <>
       <PageMeta
-        title="Experience | Thando Mashele"
-        description="Verified professional experience, hackathon collaboration, and University of Johannesburg Information Systems education of Thando Mashele."
+        title="Experience | Thandolwami Mashele"
+        description="Explore the professional experience of Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg."
       />
 
       <section className="bg-transparent pt-32 pb-24 md:pt-40 md:pb-32">

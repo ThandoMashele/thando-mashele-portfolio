@@ -26,7 +26,7 @@ export const educationEntries: EducationEntry[] = [
   {
     id: 'uj-undergraduate',
     institution: 'University of Johannesburg',
-    qualification: 'Undergraduate Qualification in Information Systems',
+    qualification: 'BCom Information Systems',
     status: 'Completed',
     description:
       'Completed undergraduate studies combining business foundations, systems analysis, database design, software development and information systems architecture.',

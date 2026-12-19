@@ -1,8 +1,8 @@
-# Thando Mashele · Portfolio
+# Thandolwami Mashele · Portfolio
 
 **[Visit my portfolio](https://thando-mashele-portfolio.onrender.com/)** · [Explore EcoTrack Mpumalanga](https://thando-mashele-portfolio.onrender.com/projects/ecotrack-mpumalanga) · [Connect on LinkedIn](https://www.linkedin.com/in/thandolwami-mashele/)
 
-I’m an Information Systems graduate from the University of Johannesburg interested in cloud infrastructure, cybersecurity and AI. This portfolio brings together my project work, experience and technical experiments.
+I’m a BCom Information Systems graduate from the University of Johannesburg interested in cloud infrastructure, cybersecurity and AI. This portfolio brings together my project work, experience and technical experiments.
 
 ## Featured case study
 

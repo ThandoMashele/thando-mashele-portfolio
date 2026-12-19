@@ -24,8 +24,8 @@ export function ContactPage() {
   return (
     <>
       <PageMeta
-        title="Contact | Thando Mashele"
-        description="Connect with Thando Mashele for graduate opportunities, technical collaborations, and conversations on cloud computing, cybersecurity and AI."
+        title="Contact | Thandolwami Mashele"
+        description="Connect with Thandolwami Mashele for graduate opportunities, technical collaborations, and conversations on cloud computing, cybersecurity and AI."
       />
 
       <section className="bg-transparent pt-32 pb-24 md:pt-40 md:pb-32">

@@ -10,7 +10,7 @@ export function LabDetailPage() {
   if (!experiment) {
     return (
       <section className="mx-auto max-w-4xl bg-transparent px-6 pt-36 pb-24 lg:px-8">
-        <PageMeta title="Experiment Not Found | Thando Mashele" />
+        <PageMeta title="Experiment Not Found | Thandolwami Mashele" />
         <h1 className="section-heading">Experiment not found.</h1>
         <p className="body-copy mt-4">
           This Lab entry has not been published yet.
@@ -29,7 +29,7 @@ export function LabDetailPage() {
   return (
     <>
       <PageMeta
-        title={`${experiment.title} | The Lab — Thando Mashele`}
+        title={`${experiment.title} | The Lab — Thandolwami Mashele`}
         description={experiment.description}
       />
 

@@ -14,7 +14,7 @@ export function ProjectDetailPage() {
   if (!project) {
     return (
       <section className="mx-auto max-w-4xl bg-transparent px-6 pt-36 pb-24 lg:px-8">
-        <PageMeta title="Project Not Found | Thando Mashele" />
+        <PageMeta title="Project Not Found | Thandolwami Mashele" />
         <h1 className="section-heading">Project not found.</h1>
         <p className="body-copy mt-4">
           The requested case study could not be located.
@@ -35,7 +35,7 @@ export function ProjectDetailPage() {
   return (
     <>
       <PageMeta
-        title={`${project.title} | Thando Mashele`}
+        title={`${project.title} | Thandolwami Mashele`}
         description={project.shortDescription}
       />
 

@@ -11,8 +11,8 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="Thando Mashele | Cloud, AI & Cybersecurity"
-        description="Explore the portfolio of Thando Mashele, an Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture."
+        title="Thandolwami Mashele | Cloud, AI & Cybersecurity"
+        description="Explore the portfolio of Thandolwami Mashele, a BCom Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture."
       />
       <HeroSection />
       <IntroSection />

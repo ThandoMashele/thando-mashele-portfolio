@@ -19,7 +19,7 @@ export function BrandLogo({ onClick }: BrandLogoProps) {
       >
         <span className="h-3 w-3 rounded-full bg-white" />
       </span>
-      <span className="text-base font-semibold tracking-tight text-white">
+      <span className="text-[13px] sm:text-base font-semibold tracking-tight text-white">
         {profile.brandName}
       </span>
     </Link>

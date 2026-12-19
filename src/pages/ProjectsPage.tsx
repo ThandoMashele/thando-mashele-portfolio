@@ -31,8 +31,8 @@ export function ProjectsPage() {
   return (
     <>
       <PageMeta
-        title="Projects | Thando Mashele"
-        description="Projects by Thando Mashele spanning systems architecture, cloud infrastructure, cybersecurity and artificial intelligence."
+        title="Projects | Thandolwami Mashele"
+        description="Projects by Thandolwami Mashele spanning systems architecture, cloud infrastructure, cybersecurity and artificial intelligence."
       />
 
       <section className="bg-transparent pt-32 pb-24 md:pt-40 md:pb-32">

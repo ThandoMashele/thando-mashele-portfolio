@@ -56,7 +56,7 @@ const catalogue: ProjectItem[] = [
     role: 'System Architect',
     date: 'Final-Year Project',
     context:
-      'University of Johannesburg final-year Information Systems project developed by a nine-member multidisciplinary student team for a Mpumalanga Provincial Government use case.',
+      'University of Johannesburg final-year BCom Information Systems project developed by a nine-member multidisciplinary student team for a Mpumalanga Provincial Government use case.',
     shortDescription:
       'I worked as System Architect on a nine-person UJ team building a prototype for tracking climate projects, monitoring emissions and reporting progress across Mpumalanga.',
     fullDescription: [

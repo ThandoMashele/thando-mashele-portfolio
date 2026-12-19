@@ -25,7 +25,7 @@ export function LabPage() {
   return (
     <>
       <PageMeta
-        title="The Lab | Thando Mashele"
+        title="The Lab | Thandolwami Mashele"
         description="An evolving collection of experiments, prototypes and ideas in progress across cloud computing, artificial intelligence and interactive development."
       />
 

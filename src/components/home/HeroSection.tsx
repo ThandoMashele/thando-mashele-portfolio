@@ -52,7 +52,7 @@ export function HeroSection() {
             {profile.heroEyebrow}
           </motion.p>
 
-          <h1 className="flex flex-col items-center font-display font-bold leading-[0.9] tracking-[-0.065em] text-[clamp(3rem,12vw,4.75rem)] md:text-[clamp(5rem,10vw,10rem)]">
+          <h1 className="flex flex-col items-center font-display font-bold leading-[0.9] tracking-[-0.065em] text-[clamp(2rem,11vw,4.75rem)] md:text-[clamp(4rem,10vw,8.5rem)]">
             <motion.span {...anim(0.42, 26)} className="block text-white">
               {profile.firstName}
             </motion.span>

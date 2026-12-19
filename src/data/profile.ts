@@ -31,15 +31,15 @@ export interface ProfileConfig {
 }
 
 export const profile: ProfileConfig = {
-  fullName: 'Thando Mashele',
-  firstName: 'Thando',
+  fullName: 'Thandolwami Mashele',
+  firstName: 'Thandolwami',
   lastName: 'Mashele.',
-  brandName: 'Thando.',
+  brandName: 'Thandolwami Mashele',
   location: 'South Africa',
   availability: 'Open to opportunities.',
   tagline: 'Building secure, intelligent digital systems.',
   heroTopLeft:
-    'Information Systems graduate passionate about cloud, AI and cybersecurity.',
+    'BCom Information Systems graduate passionate about cloud, AI and cybersecurity.',
   heroTopRightLine1: 'Based in South Africa.',
   heroTopRightLine2: 'Open to opportunities.',
   heroEyebrow: 'CLOUD · AI · CYBERSECURITY',
@@ -47,7 +47,7 @@ export const profile: ProfileConfig = {
   heroVideoFallbackUrl:
     'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4',
   portraitUrl: null,
-  portraitAlt: 'Portrait of Thando Mashele',
+  portraitAlt: 'Portrait of Thandolwami Mashele',
   contact: {
     email: 'cmashele85@gmail.com',
     linkedinUrl: 'https://www.linkedin.com/in/thandolwami-mashele/',
@@ -57,9 +57,9 @@ export const profile: ProfileConfig = {
   },
   seo: {
     siteUrl: null,
-    defaultTitle: 'Thando Mashele | Cloud, AI & Cybersecurity',
+    defaultTitle: 'Thandolwami Mashele | Cloud, AI & Cybersecurity',
     defaultDescription:
-      'Explore the portfolio of Thando Mashele, an Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture.',
+      'Explore the portfolio of Thandolwami Mashele, a BCom Information Systems graduate with experience and interests in cloud computing, cybersecurity, artificial intelligence and systems architecture.',
   },
 };
 
@@ -67,7 +67,7 @@ export const homepageAboutCopy = {
   label: '01 / ABOUT ME',
   heading: 'Where business meets technology.',
   paragraphs: [
-    "I'm Thando Mashele, an Information Systems graduate from the University of Johannesburg with a particular interest in cloud computing, artificial intelligence and cybersecurity.",
+    "I'm Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg with a particular interest in cloud computing, artificial intelligence and cybersecurity.",
     'I enjoy understanding how organisations work and translating real-world challenges into practical digital solutions.',
     "My experience spans systems architecture, cloud projects, cybersecurity and collaborative software development. I'm particularly interested in how emerging technologies can be built, deployed and secured responsibly.",
   ],

@@ -6,7 +6,7 @@ export function NotFoundPage() {
   return (
     <>
       <PageMeta
-        title="Page Not Found | Thando Mashele"
+        title="Page Not Found | Thandolwami Mashele"
         description="The requested page could not be found."
       />
       <section className="flex min-h-[75vh] items-center bg-transparent pt-24">

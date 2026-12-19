@@ -32,7 +32,7 @@ const approachPrinciples = [
   {
     title: 'Collaborating with others',
     detail:
-      'Working across multidisciplinary teams, from a nine-member final-year Information Systems project to collaborative hackathon sprints.',
+      'Working across multidisciplinary teams, from a nine-member final-year BCom Information Systems project to collaborative hackathon sprints.',
   },
   {
     title: 'Documenting technical work',
@@ -45,8 +45,8 @@ export function AboutPage() {
   return (
     <>
       <PageMeta
-        title="About | Thando Mashele"
-        description="Learn about Thando Mashele, an Information Systems graduate from the University of Johannesburg focused on cloud computing, cybersecurity and AI."
+        title="About | Thandolwami Mashele"
+        description="Learn about Thandolwami Mashele, a BCom Information Systems graduate from the University of Johannesburg focused on cloud computing, cybersecurity and AI."
       />
 
       <section className="bg-transparent pt-32 pb-20 md:pt-40 md:pb-28">
@@ -81,7 +81,7 @@ export function AboutPage() {
                 </h2>
                 <div className="mt-4 space-y-4">
                   <p className="body-copy">
-                    I&apos;m Thando Mashele, an Information Systems graduate
+                    I&apos;m Thandolwami Mashele, a BCom Information Systems graduate
                     from the University of Johannesburg based in South Africa,
                     focused on cloud computing, artificial intelligence and
                     cybersecurity.
@@ -99,7 +99,7 @@ export function AboutPage() {
                   My journey
                 </h2>
                 <p className="body-copy mt-4">
-                  My background in Information Systems grounded me in how
+                  My BCom Information Systems degree taught me how
                   organisations operate, manage data and coordinate processes.
                   Through final-year system architecture work on EcoTrack
                   Mpumalanga, collaborative problem solving at the Vodacom
